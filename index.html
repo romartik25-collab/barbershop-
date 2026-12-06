@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Барбершоп «Стиль» — мужские стрижки в Минске</title>
+<meta name="description" content="Мужской барбершоп в центре Минска. Стрижка, борода, бритьё. Запись онлайн и по телефону. Работаем ежедневно 10:00–21:00.">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#0a0a0a;--ink:#161616;--white:#fafafa;--yellow:#ffd400;
+  --grey:#8a8a8a;--line:rgba(10,10,10,.14);
+  --font:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--white);color:var(--black);font:400 18px/1.6 var(--font);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+#bar{position:fixed;top:0;left:0;height:4px;width:0;background:var(--yellow);z-index:20}
+
+header{position:sticky;top:0;z-index:10;background:rgba(10,10,10,.82);backdrop-filter:blur(12px);color:var(--white)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:62px}
+.logo{font-weight:900;letter-spacing:-.03em;text-decoration:none;font-size:19px}
+.logo i{color:var(--yellow);font-style:normal}
+nav{display:flex;align-items:center;gap:22px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;opacity:.8}
+nav a:hover{opacity:1;color:var(--yellow)}
+nav .cta{background:var(--yellow);color:var(--black);padding:9px 18px;border-radius:99px;font-weight:700;opacity:1}
+nav .cta:hover{background:var(--white);color:var(--black)}
+@media(max-width:720px){nav a:not(.cta){display:none}}
+
+.hero{background:var(--black);color:var(--white);position:relative;overflow:hidden;padding:84px 0 90px}
+.blob{position:absolute;width:520px;height:520px;right:-160px;top:-120px;border-radius:50%;background:radial-gradient(circle,rgba(255,212,0,.42),rgba(255,212,0,0) 65%);animation:float 9s ease-in-out infinite alternate}
+@keyframes float{to{transform:translate(-60px,50px) scale(1.12)}}
+.hero .wrap{position:relative}
+.tag{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border:1px solid #3a3a3a;border-radius:99px;padding:7px 15px}
+.tag b{width:9px;height:9px;border-radius:50%;background:var(--yellow);box-shadow:0 0 0 4px rgba(255,212,0,.25)}
+h1{font:900 clamp(44px,10.5vw,112px)/.98 var(--font);letter-spacing:-.05em;margin:28px 0 24px}
+h1 mark{background:none;color:var(--yellow)}
+.lead{font-size:clamp(18px,2.4vw,23px);max-width:28em;color:#cfcfcf}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-block;padding:16px 28px;border-radius:99px;font-weight:700;text-decoration:none;border:2px solid var(--white);color:var(--white);transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn.y{background:var(--yellow);border-color:var(--yellow);color:var(--black)}
+.btn.y:hover{background:var(--white);border-color:var(--white)}
+.stats{display:flex;flex-wrap:wrap;gap:34px;margin-top:56px}
+.stats div b{display:block;font:900 clamp(30px,5vw,44px)/1 var(--font);letter-spacing:-.04em;color:var(--yellow)}
+.stats div span{font-size:14px;color:#a9a9a9}
+
+.marq{background:var(--yellow);color:var(--black);overflow:hidden;white-space:nowrap;border-block:2px solid var(--black)}
+.marq div{display:inline-block;padding:14px 0;font:900 22px var(--font);letter-spacing:-.02em;animation:run 26s linear infinite}
+.marq span{margin:0 22px}
+@keyframes run{to{transform:translateX(-50%)}}
+
+section{padding:92px 0}
+.num{font-size:14px;font-weight:800;letter-spacing:.1em;color:var(--grey)}
+h2{font:900 clamp(32px,6.5vw,60px)/1.02 var(--font);letter-spacing:-.045em;margin:8px 0 34px}
+.rv{opacity:1}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}
+.js .rv.in{opacity:1;transform:none}
+
+.about p{font-size:clamp(20px,2.6vw,26px);line-height:1.45;max-width:30em;letter-spacing:-.01em}
+.about p+p{margin-top:16px;color:#555}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;list-style:none;padding:0}
+.chips li{background:var(--black);color:var(--white);border-radius:99px;padding:8px 18px;font-weight:500;font-size:15px}
+
+/* услуги и прайс */
+.sgrid{display:grid;gap:16px}
+@media(min-width:800px){.sgrid{grid-template-columns:repeat(3,1fr)}}
+.svc{background:var(--black);color:var(--white);border-radius:26px;padding:30px;transition:transform .25s,background .25s}
+.svc:hover{transform:translateY(-6px);background:var(--ink)}
+.svc .ic{width:50px;height:50px;border-radius:16px;background:var(--yellow);color:var(--black);display:grid;place-items:center;font:900 22px var(--font);margin-bottom:22px}
+.svc h3{font:800 22px/1.15 var(--font);letter-spacing:-.03em;margin-bottom:10px}
+.svc p{font-size:16px;color:#bdbdbd}
+.svc .price{display:inline-block;margin-top:14px;font:900 18px var(--font);color:var(--yellow)}
+
+.price-list{border-top:2px solid var(--black);margin-top:40px}
+.price-list li{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:2px solid var(--black);list-style:none;font-size:18px}
+.price-list b{font:800 20px var(--font);letter-spacing:-.02em;white-space:nowrap}
+
+/* мастера */
+.team{background:#f0f0ee}
+.tgrid{display:grid;gap:16px}
+@media(min-width:700px){.tgrid{grid-template-columns:repeat(3,1fr)}}
+.master{background:var(--white);border-radius:24px;padding:26px;border:1px solid var(--line);text-align:center;transition:transform .25s}
+.master:hover{transform:translateY(-5px)}
+.avatar{width:110px;height:110px;border-radius:50%;margin:0 auto 16px;background:var(--black);color:var(--yellow);display:grid;place-items:center;font:900 40px var(--font)}
+.master h3{font:800 22px/1.2 var(--font);letter-spacing:-.03em}
+.master .role{font-size:14px;color:var(--grey);font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin:6px 0 10px}
+.master p{font-size:15px;color:#555}
+
+/* запись */
+.booking{background:var(--black);color:var(--white)}
+.booking .num{color:#8f8f8f}
+.bgrid{display:grid;gap:16px}
+@media(min-width:700px){.bgrid{grid-template-columns:1fr 1fr}}
+.bcard{border:1px solid #333;border-radius:26px;padding:28px;background:var(--ink)}
+.bcard h3{font:900 24px/1.15 var(--font);letter-spacing:-.03em;margin-bottom:12px}
+.bcard p{color:#bdbdbd;font-size:16px;margin-bottom:20px}
+.bcard .btn{width:100%;text-align:center}
+.contacts-row{display:flex;flex-wrap:wrap;gap:24px;margin-top:34px}
+.contacts-row div b{display:block;font:800 18px var(--font);color:var(--yellow);margin-bottom:4px}
+.contacts-row div span{color:#cfcfcf;font-size:16px}
+
+.faq details{border-bottom:2px solid var(--black);padding:22px 0}
+.faq summary{cursor:pointer;font:800 clamp(19px,3vw,24px)/1.25 var(--font);letter-spacing:-.03em;list-style:none;display:flex;justify-content:space-between;gap:20px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:30px;line-height:1;color:var(--black);background:var(--yellow);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex:none;transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin-top:14px;max-width:34em;color:#444}
+.faq{border-top:2px solid var(--black)}
+
+.contact{background:var(--yellow);color:var(--black);text-align:left}
+.contact .num{color:rgba(10,10,10,.6)}
+.contact h2{font-size:clamp(40px,10vw,110px);line-height:.95}
+.contact p{font-size:21px;max-width:26em;margin-bottom:30px}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+.links a{padding:18px 32px;border-radius:99px;font-weight:800;text-decoration:none;background:var(--black);color:var(--white);transition:transform .2s}
+.links a:hover{transform:translateY(-4px) rotate(-1deg)}
+.links a+a{background:transparent;color:var(--black);border:2px solid var(--black)}
+.links a+a:hover{background:var(--black);color:var(--white)}
+.handle{margin-top:26px;font-weight:600}
+footer{background:var(--black);color:#8f8f8f;padding:26px 0 40px;font-size:14px}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.blob,.marq div{animation:none}.js .rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">Барбершоп<i>.</i></a>
+    <nav>
+      <a href="#about">О нас</a>
+      <a href="#services">Услуги</a>
+      <a href="#team">Мастера</a>
+      <a href="#prices">Цены</a>
+      <a class="cta" href="#contacts">Записаться</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="blob"></div>
+    <div class="wrap">
+      <span class="tag"><b></b>Мужской барбершоп · Минск</span>
+      <h1>Стрижка, которая <mark>держит форму</mark></h1>
+      <p class="lead">Мужские стрижки, оформление бороды и классическое бритьё. Работаем ежедневно 10:00–21:00. Запись онлайн или по телефону.</p>
+      <div class="btns">
+        <a class="btn y" href="#contacts">Записаться</a>
+        <a class="btn" href="tel:+375291234567">+375 29 123-45-67</a>
+      </div>
+      <div class="stats">
+        <div><b>10:00–21:00</b><span>ежедневно</span></div>
+        <div><b>3</b><span>опытных мастера</span></div>
+        <div><b>30 мин</b><span>средняя стрижка</span></div>
+        <div><b>5 лет</b><span>работаем в Минске</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="marq" aria-hidden="true"><div>
+    <span>МУЖСКИЕ СТРИЖКИ</span>✦<span>БОРОДА</span>✦<span>БРИТЬЁ</span>✦<span>ДЕТСКИЕ СТРИЖКИ</span>✦<span>КАМУФЛЯЖ СЕДИНЫ</span>✦<span>МУЖСКИЕ СТРИЖКИ</span>✦<span>БОРОДА</span>✦<span>БРИТЬЁ</span>✦<span>ДЕТСКИЕ СТРИЖКИ</span>✦<span>КАМУФЛЯЖ СЕДИНЫ</span>✦<span>МУЖСКИЕ СТРИЖКИ</span>✦<span>БОРОДА</span>✦<span>БРИТЬЁ</span>✦<span>ДЕТСКИЕ СТРИЖКИ</span>✦<span>КАМУФЛЯЖ СЕДИНЫ</span>✦
+  </div></div>
+
+  <section id="about" class="about">
+    <div class="wrap rv">
+      <span class="num">01 — О НАС</span>
+      <h2>Барбершоп без лишнего пафоса</h2>
+      <p>Мы делаем мужские стрижки, которые легко уложить дома. Без сложных схем, без навязывания услуг — только то, что вам подходит.</p>
+      <p>В центре Минска, 5 минут от метро. Можно записаться на конкретное время и не сидеть в очереди.</p>
+      <ul class="chips"><li>Центр Минска</li><li>Запись онлайн</li><li>Кофе и Wi-Fi</li><li>Работаем без выходных</li></ul>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap rv">
+      <span class="num">02 — УСЛУГИ</span>
+      <h2>Что мы делаем</h2>
+      <div class="sgrid">
+        <div class="svc"><div class="ic">✂</div><h3>Мужская стрижка</h3><p>Классика, фейд, текстура. Обсуждаем форму, делаем так, чтобы держалась.</p><span class="price">от 25 руб.</span></div>
+        <div class="svc"><div class="ic">🧔</div><h3>Борода</h3><p>Оформление, коррекция формы, уход. Придаём аккуратный вид.</p><span class="price">от 15 руб.</span></div>
+        <div class="svc"><div class="ic">🪒</div><h3>Классическое бритьё</h3><p>Опасная бритва, горячее полотенце, уход после. Ритуал, а не просто бритьё.</p><span class="price">от 20 руб.</span></div>
+        <div class="svc"><div class="ic">👦</div><h3>Детская стрижка</h3><p>Для мальчиков до 12 лет. Аккуратно, быстро и без слёз.</p><span class="price">от 18 руб.</span></div>
+        <div class="svc"><div class="ic">🎨</div><h3>Камуфляж седины</h3><p>Естественное тонирование без эффекта «покрасился».</p><span class="price">от 20 руб.</span></div>
+        <div class="svc"><div class="ic">💈</div><h3>Комплекс</h3><p>Стрижка + борода. Выгоднее, чем по отдельности.</p><span class="price">от 35 руб.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="prices" style="padding-top:0">
+    <div class="wrap rv">
+      <span class="num">03 — ПРАЙС</span>
+      <h2>Цены</h2>
+      <ul class="price-list">
+        <li><span>Мужская стрижка</span><b>25 руб.</b></li>
+        <li><span>Стрижка машинкой (одна длина)</span><b>15 руб.</b></li>
+        <li><span>Оформление бороды</span><b>15 руб.</b></li>
+        <li><span>Классическое бритьё</span><b>20 руб.</b></li>
+        <li><span>Детская стрижка (до 12 лет)</span><b>18 руб.</b></li>
+        <li><span>Камуфляж седины</span><b>20 руб.</b></li>
+        <li><span>Стрижка + борода</span><b>35 руб.</b></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="team" class="team">
+    <div class="wrap rv">
+      <span class="num">04 — МАСТЕРА</span>
+      <h2>Кто вас подстрижёт</h2>
+      <div class="tgrid">
+        <div class="master"><div class="avatar">А</div><h3>Алексей</h3><div class="role">Барбер · 7 лет</div><p>Классика, фейды, работа с бородой. Любит точные формы.</p></div>
+        <div class="master"><div class="avatar">Д</div><h3>Дмитрий</h3><div class="role">Барбер · 5 лет</div><p>Текстурные стрижки и современные укладки. Поможет подобрать форму.</p></div>
+        <div class="master"><div class="avatar">М</div><h3>Максим</h3><div class="role">Барбер · 4 года</div><p>Бритьё опасной бритвой, уход за бородой. Спокойный и внимательный.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking" class="booking">
+    <div class="wrap rv">
+      <span class="num">05 — ЗАПИСЬ</span>
+      <h2>Запишитесь на удобное время</h2>
+      <div class="bgrid">
+        <div class="bcard">
+          <h3>Онлайн</h3>
+          <p>Напишите нам в Telegram или Instagram — подберём время и мастера.</p>
+          <a class="btn y" href="https://t.me/barbershop" target="_blank" rel="noopener">Написать в Telegram</a>
+        </div>
+        <div class="bcard">
+          <h3>По телефону</h3>
+          <p>Позвоните — ответим и запишем. Работаем ежедневно с 10:00 до 21:00.</p>
+          <a class="btn" href="tel:+375291234567">+375 29 123-45-67</a>
+        </div>
+      </div>
+      <div class="contacts-row">
+        <div><b>Адрес</b><span>г. Минск, ул. Примерная, 10</span></div>
+        <div><b>Часы работы</b><span>Ежедневно 10:00–21:00</span></div>
+        <div><b>Метро</b><span>5 минут от ст. «Площадь Ленина»</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="faq-sec">
+    <div class="wrap rv">
+      <span class="num">06 — ВОПРОСЫ</span>
+      <h2>Частые вопросы</h2>
+      <div class="faq">
+        <details><summary>Нужно ли записываться заранее?</summary><p>Желательно. Так вы не будете ждать и попадёте к нужному мастеру. Но если есть окно — подстрижём и без записи.</p></details>
+        <details><summary>Сколько длится стрижка?</summary><p>Обычно 30–40 минут. Стрижка с бородой — около часа.</p></details>
+        <details><summary>Можно ли прийти с ребёнком?</summary><p>Да, делаем детские стрижки для мальчиков до 12 лет.</p></details>
+        <details><summary>Как оплатить?</summary><p>Наличными или картой на месте. Предоплата не нужна.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacts" class="contact">
+    <div class="wrap rv">
+      <span class="num">07 — КОНТАКТЫ</span>
+      <h2>Ждём вас</h2>
+      <p>Запишитесь удобным способом — подберём время и мастера.</p>
+      <div class="links">
+        <a href="https://t.me/barbershop" target="_blank" rel="noopener">Telegram</a>
+        <a href="https://www.instagram.com/barbershop/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+      <p class="handle">г. Минск, ул. Примерная, 10 · +375 29 123-45-67</p>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© <span id="y">2026</span> Барбершоп «Стиль», Минск</div></footer>
+
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+
+var bar=document.getElementById('bar');
+function prog(){var h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100||0)+'%'}
+addEventListener('scroll',prog,{passive:true});prog();
+
+var els=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+  els.forEach(function(el){io.observe(el)});
+}else{els.forEach(function(el){el.classList.add('in')})}
+</script>
+</body>
+</html>
